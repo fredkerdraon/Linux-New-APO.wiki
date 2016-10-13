@@ -1,6 +1,6 @@
-Assets
-Liabilities
-Kapital
-Income
-Expenses
-profit and loss
+* Assets
+* Liabilities
+* Kapital
+* Income
+* Expenses
+* Profit and loss

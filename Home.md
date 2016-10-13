@@ -5,7 +5,9 @@ Welcome to the MyFirstWindow wiki!
 ## Asset and Liability management
 
 ### Assets
+Will allow to manage a list of your assets that will contribute to your capital
 ### Liabilities
+Will allow to manage a list of your liabilities that will contribute to your capital
 ### Kapital
 ### Income
 ### Expenses

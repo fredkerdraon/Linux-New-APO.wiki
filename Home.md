@@ -1,5 +1,6 @@
 Welcome to the MyFirstWindow wiki!
-= Mon titre de niveau 1 =
+
+# Mon titre de niveau 1
 
 <pre>
     private String[] columnInfoBulle = new String[]{
@@ -14,7 +15,7 @@ Welcome to the MyFirstWindow wiki!
 </pre>
 
 
-== Mon titre de niveau 2 ==
+# Mon titre de niveau 2
 
 # Item1
 # Item2

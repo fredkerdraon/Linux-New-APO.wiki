@@ -7,12 +7,15 @@ Welcome to the MyFirstWindow wiki!
 ### Assets
 ### Liabilities
 ### Kapital
-
-## Cash balance management
-
 ### Income
 ### Expenses
 ### Profit and Loss
+
+## Project management
+
+### Tasks
+### Burndown
+### Events
 
 * Item1
 * Item2

@@ -1,1 +1,1 @@
-# List anll the assets
+# List all the assets

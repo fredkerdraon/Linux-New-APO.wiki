@@ -22,6 +22,7 @@ Cumulated along the data history
 ### Profit and Loss
 This is basically the difference between the income and the expenses in your portfolio
 A few scenarios have been created and are simulated to find the best way to improve cash management
+![](/media/sf_Downloads/Cash-Balance.png)
 ## Project management
 
 ### Tasks

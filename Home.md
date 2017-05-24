@@ -12,7 +12,7 @@ Will allow to manage a list of your liabilities that will contribute to your cap
 ### Income
 ### Expenses
 ### Profit and Loss
-
+A few scenarios have been created and are simulated to find the best way to improve cash management
 ## Project management
 
 ### Tasks

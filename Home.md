@@ -32,5 +32,3 @@ A few scenarios have been created and are simulated to find the best way to impr
 * Item1
 * Item2
 * Item3
-
-<https://github.com/>

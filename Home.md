@@ -9,9 +9,18 @@ Will allow to manage a list of your assets that will contribute to your capital
 ### Liabilities
 Will allow to manage a list of your liabilities that will contribute to your capital
 ### Kapital
+Result of the assets - liabilities in your portfolio
 ### Income
-### Expenses
+List of the different incomes contributing to your portfolio, with different views available.
+Detail by categories
+Cumulated along the data history
+
+### Charges
+List of the different incomes contributing to your portfolio, with different views available.
+Detail by categories
+Cumulated along the data history
 ### Profit and Loss
+This is basically the difference between the income and the expenses in your portfolio
 A few scenarios have been created and are simulated to find the best way to improve cash management
 ## Project management
 

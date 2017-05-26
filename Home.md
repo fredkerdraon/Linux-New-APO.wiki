@@ -10,6 +10,7 @@ Will allow to manage a list of your assets that will contribute to your capital
 Will allow to manage a list of your liabilities that will contribute to your capital
 ### Kapital
 Result of the assets - liabilities in your portfolio
+[[https://github.com/fredkerdraon/MyData/blob/master/Kapital.png|alt=octocat]]
 ### Income
 List of the different incomes contributing to your portfolio, with different views available.
 Detail by categories

@@ -24,7 +24,7 @@ This is basically the difference between the income and the expenses in your por
 A few scenarios have been created and are simulated to find the best way to improve cash management
 [[MyData/Cash-Balance.png]]([../MyData/Cash-Balance.png])
 ## Project management
-
+[[https://github.com/fredkerdraon/MyData/blob/master/Cash-Balance.png|alt=octocat]]
 ### Tasks
 ### Burndown
 ### Events

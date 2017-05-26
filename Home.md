@@ -20,6 +20,7 @@ Cumulated along the data history
 List of the different incomes contributing to your portfolio, with different views available.
 Detail by categories
 Cumulated along the data history
+[[https://github.com/fredkerdraon/MyData/blob/master/Spider-Charges.png|alt=octocat]]
 ### Profit and Loss
 This is basically the difference between the income and the expenses in your portfolio
 A few scenarios have been created and are simulated to find the best way to improve cash management

@@ -28,7 +28,7 @@ A few scenarios have been created and are simulated to find the best way to impr
 ## Project management
 [[https://github.com/fredkerdraon/MyData/blob/master/Cash-Balance.png|alt=octocat]]
 ### Tasks
-[[https://github.com/fredkerdraon/MyData/blob/Stocks.png|alt=octocat]]
+[[https://github.com/fredkerdraon/MyData/Stocks.png|alt=octocat]]
 ### Burndown
 ### Events
 

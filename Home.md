@@ -27,6 +27,7 @@ A few scenarios have been created and are simulated to find the best way to impr
 [[MyData/Cash-Balance.png]]([../MyData/Cash-Balance.png])
 ## Project management
 [[https://github.com/fredkerdraon/MyData/blob/master/Cash-Balance.png|alt=octocat]]
+[[https://github.com/fredkerdraon/MyData/blob/master/Stocks.png|alt=octocat]]
 ### Tasks
 ### Burndown
 ### Events

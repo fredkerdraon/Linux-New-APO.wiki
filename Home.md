@@ -14,6 +14,7 @@ Will allow to manage a list of your assets that will contribute to your capital
     puts 'bar'
   end
 ```
+[[https://github.com/fredkerdraon/MyData/Finance.pdf|alt=octocat]]
 ### Liabilities
 Will allow to manage a list of your liabilities that will contribute to your capital
 ### Kapital

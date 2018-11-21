@@ -9,6 +9,11 @@ Will allow to manage a list of your assets that will contribute to your capital
 - Init price
 - Return
 - Etc
+```ruby
+  def foo
+    puts 'bar'
+  end
+```
 ### Liabilities
 Will allow to manage a list of your liabilities that will contribute to your capital
 ### Kapital

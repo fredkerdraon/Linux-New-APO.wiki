@@ -6,6 +6,9 @@ Welcome to the MyFirstWindow wiki!
 
 ### Assets
 Will allow to manage a list of your assets that will contribute to your capital
+- Init price
+- Return
+- Etc
 ### Liabilities
 Will allow to manage a list of your liabilities that will contribute to your capital
 ### Kapital

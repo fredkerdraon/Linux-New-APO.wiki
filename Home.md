@@ -1,3 +1,22 @@
+
+
+<!-- toc -->
+
+- [Architecture and Design](#architecture-and-design)
+  * [Asset and Liability management](#asset-and-liability-management)
+    + [Assets](#assets)
+    + [Liabilities](#liabilities)
+    + [Kapital](#kapital)
+    + [Income](#income)
+    + [Charges](#charges)
+    + [Profit and Loss](#profit-and-loss)
+  * [Project management](#project-management)
+    + [Tasks](#tasks)
+    + [Burndown](#burndown)
+    + [Events](#events)
+
+<!-- tocstop -->
+
 Welcome to the MyFirstWindow wiki!
 
 # Architecture and Design

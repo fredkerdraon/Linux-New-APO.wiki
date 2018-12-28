@@ -19,8 +19,6 @@
 
 <!-- tocstop -->
 
-Welcome to the MyFirstWindow wiki!
-
 # Architecture and Design
 
 ## Asset and Liability management
